@@ -8,50 +8,12 @@ Back in KSP 0.19, developers NovaSilisko and HarvesteR proposed a resource syste
 
 Copy the contents of the mod's GameData directory into your GameData folder.
 
---RELEASE NOTES---
+Changes
 
-1.2.2
-- Support for SunkWorks.
-
-1.2.1
-- Support for Blueshift and Kerbal Flying Saucers.
-
-1.2.0
-- Support for KSP 1.11.1
-
-1.1.3
-- Minor tweaks and bug fixes
-
-1.1.1
-- Compatibility update
-
-1.1.0
-- Updated to KSP 1.8
-
-1.0.7
-- Module Manager magic to help mods determine when Classic Stock is enabled.
-
-1.0.6
-- Minor update
-
-1.0.5
-- Recompiled for KSP 1.6
-
-1.0.4
-- Updated Raptium template - thanks JadeOfMaar! :)
-
-1.0.3
-- Fixed Play Mode folder definitions.
-
-1.0.2
-- Moved IntakeLqd definition to Common; needed by KFS.
-
-1.0.1
-- Updated resource definitions - thanks JadeOfMaar! :)
-
-1.0 Initial Release
+- Updated converter efficiency ratings- experienced kerbals matter!
 
 ---LICENSE---
+
 GPLV3
 
 Wild Blue Industries is trademarked by Michael Billard. All rights reserved.
